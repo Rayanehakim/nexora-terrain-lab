@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A small terrain experiment: what happens to slope and relief when you change map resolution?">
+<meta name="theme-color" content="#121d1b"><title>NEXORA Terrain Lab</title><link rel="stylesheet" href="./style.css"></head>
+<body><div class="shell">
+<header><a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>NEXORA <small>TERRAIN LAB</small></a><a href="#method">How it works</a></header>
+<main id="top">
+<section class="hero"><p class="eyebrow">FIELD NOTE 01 / TERRAIN RESOLUTION</p><h1>Same ground.<br><em>Different map.</em></h1><p class="intro">Erfoud and San Pedro de Atacama are both desert landscapes. But do their terrain measurements tell the same story when the map gets coarser?</p></section>
+<section class="experiment" aria-labelledby="experiment-title"><div class="control">
+<div><p class="eyebrow">THE EXPERIMENT</p><h2 id="experiment-title">Change the grid size</h2></div>
+<fieldset id="resolutions"><legend class="sr">Grid cell size</legend><label><input type="radio" name="size" value="1" checked><span>40 m</span></label><label><input type="radio" name="size" value="2"><span>80 m</span></label><label><input type="radio" name="size" value="4"><span>160 m</span></label></fieldset>
+</div>
+<p id="loading" role="status">Loading the two elevation windows…</p><div id="maps" class="mapgrid"></div>
+<div id="finding" class="finding" hidden><p class="eyebrow">WHAT CHANGED</p><p id="result" aria-live="polite"></p><button id="export" type="button">Download comparison CSV</button></div>
+</section>
+<section id="method" class="method"><p class="eyebrow">METHOD &amp; LIMITS</p><h2>Two samples, not two whole regions.</h2><div class="methodgrid">
+<div><h3>What’s measured</h3><p>Both windows cover about 2.56 km × 2.56 km. The coarser grids average neighboring cells. Relief is the difference between the highest and lowest grid values. The 90th-percentile slope is the value that 90% of interior slopes fall at or below.</p></div>
+<div><h3>What isn’t measured</h3><p>The 40 m grid is a resampled grid, not a claim about sensor accuracy. These windows are small, and terrain shape alone doesn’t tell us whether a site is a good planetary analogue. Geology, hazards and field observations would need separate checks.</p></div>
+</div><p class="sources">Elevation source: <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen / Tilezen Terrain Tiles</a>. <a href="./terrain.json">Download the input grids and source tile hashes</a>.</p></section>
+</main><footer>Independent follow-up to Echo Void Atlas <span>Experimental v0.1</span></footer>
+</div><script type="module" src="./app.mjs"></script></body></html>
