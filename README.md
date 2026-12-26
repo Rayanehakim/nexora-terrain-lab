@@ -1,5 +1,9 @@
 # NEXORA Terrain Lab
 
+## Demo\n\nStart the local server below. Compare the **40 m** and **80 m** views, then export each CSV. Which site has the steeper 90th-percentile slope at each resolution?
+
+![Two terrain maps and slope statistics](demo-preview.png)
+
 This project takes one question from Echo Void Atlas and makes it easy to check: if I look at the same two patches of ground on a coarser map, do I get the same answer about their slopes?
 
 The demo compares equal-size windows near Erfoud, Morocco, and San Pedro de Atacama, Chile. Pick 40, 80 or 160 metres per grid cell. The two elevation maps, relief, median slope and 90th-percentile slope all update. The CSV button exports the displayed result.
