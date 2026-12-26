@@ -1,6 +1,8 @@
 # NEXORA Terrain Lab
 
-## Demo\n\nStart the local server below. Compare the **40 m** and **80 m** views, then export each CSV. Which site has the steeper 90th-percentile slope at each resolution?
+## Demo
+
+Start the local server below. Compare the **40 m** and **80 m** views, then export each CSV. Which site has the steeper 90th-percentile slope at each resolution?
 
 ![Two terrain maps and slope statistics](demo-preview.png)
 
